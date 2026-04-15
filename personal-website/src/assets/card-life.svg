@@ -1,0 +1,11 @@
+<svg width="320" height="180" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="180" rx="20" fill="#FFF3E6"/>
+  <circle cx="264" cy="42" r="20" fill="#F6B26B"/>
+  <rect x="36" y="42" width="124" height="86" rx="16" fill="#FFFFFF"/>
+  <rect x="56" y="66" width="84" height="12" rx="6" fill="#FFD6BA"/>
+  <rect x="56" y="86" width="56" height="12" rx="6" fill="#EF7C5B" opacity="0.45"/>
+  <path d="M206 126C206 103.909 223.909 86 246 86V86C268.091 86 286 103.909 286 126V126H206Z" fill="#F9B184"/>
+  <rect x="220" y="70" width="50" height="18" rx="9" fill="#FFFFFF"/>
+  <circle cx="195" cy="58" r="14" fill="#EF7C5B" opacity="0.25"/>
+  <text x="36" y="152" fill="#8A6F5A" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Life</text>
+</svg>

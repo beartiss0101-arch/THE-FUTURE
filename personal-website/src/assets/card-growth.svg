@@ -1,0 +1,11 @@
+<svg width="320" height="180" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="180" rx="20" fill="#FFF8EF"/>
+  <rect x="34" y="118" width="252" height="18" rx="9" fill="#F6B26B" opacity="0.55"/>
+  <path d="M160 116V58" stroke="#8ABF66" stroke-width="10" stroke-linecap="round"/>
+  <path d="M160 74C160 54 178 38 200 38C200 58 182 74 160 74Z" fill="#95D36E"/>
+  <path d="M160 86C160 66 142 50 120 50C120 70 138 86 160 86Z" fill="#7FB35D"/>
+  <circle cx="232" cy="46" r="18" fill="#EF7C5B" opacity="0.2"/>
+  <rect x="58" y="34" width="56" height="56" rx="10" fill="#FFFFFF"/>
+  <path d="M72 66L84 54L100 68" stroke="#F6B26B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="154" fill="#8A6F5A" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Growth</text>
+</svg>
